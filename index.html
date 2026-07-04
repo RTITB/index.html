@@ -1,187 +1,204 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Operator Details - RTITB Style</title>
+<meta charset="UTF-8">
+<title>Operator Details</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #ffffff;
-            margin: 0;
-            color: #333;
-        }
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #ffffff;
+        color: #222;
+    }
 
-        .header {
-            background: #0b3d91;
-            color: white;
-            padding: 15px;
-            text-align: center;
-            font-size: 20px;
-            font-weight: bold;
-        }
+    .topbar {
+        background: #002f6c;
+        color: #fff;
+        padding: 14px;
+        text-align: center;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
 
-        .container {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 20px;
-        }
+    .container {
+        max-width: 850px;
+        margin: 30px auto;
+        padding: 20px;
+    }
 
-        h2 {
-            border-bottom: 2px solid #0b3d91;
-            padding-bottom: 5px;
-            color: #0b3d91;
-        }
+    .header-flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
 
+    h1 {
+        font-size: 22px;
+        margin-bottom: 5px;
+    }
+
+    .badge {
+        font-size: 18px;
+        color: #002f6c;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .details {
+        display: grid;
+        grid-template-columns: 200px auto;
+        row-gap: 8px;
+        font-size: 15px;
+    }
+
+    .photo img {
+        width: 160px;
+        height: 200px;
+        object-fit: cover;
+        border: 3px solid #002f6c;
+        border-radius: 5px;
+    }
+
+    .section {
+        margin-top: 30px;
+    }
+
+    .section h2 {
+        font-size: 18px;
+        border-bottom: 2px solid #002f6c;
+        padding-bottom: 5px;
+        margin-bottom: 10px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+    }
+
+    th {
+        background: #002f6c;
+        color: white;
+        padding: 10px;
+        text-align: left;
+    }
+
+    td {
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .menu {
+        margin-top: 40px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 13px;
+        color: #002f6c;
+        border-top: 1px solid #ddd;
+        padding-top: 15px;
+    }
+
+    .footer {
+        text-align: center;
+        margin-top: 40px;
+        font-size: 12px;
+        color: #777;
+    }
+
+    @media (max-width: 600px) {
         .details {
-            margin-top: 15px;
+            grid-template-columns: 1fr;
         }
-
-        .details p {
-            margin: 8px 0;
-            font-size: 15px;
+        .header-flex {
+            flex-direction: column;
+            align-items: flex-start;
         }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 15px;
-        }
-
-        th {
-            background: #0b3d91;
-            color: white;
-            padding: 10px;
-        }
-
-        td {
-            padding: 10px;
-            border-bottom: 1px solid #ccc;
-            text-align: center;
-        }
-
-        .status {
-            color: green;
-            font-weight: bold;
-        }
-
-        .menu {
-            display: flex;
-            justify-content: space-around;
-            background: #f4f4f4;
-            padding: 10px;
-            margin-top: 30px;
-            font-size: 14px;
-        }
-
-        .menu span {
-            color: #0b3d91;
-            font-weight: bold;
-        }
-
-        .footer {
-            margin-top: 40px;
-            text-align: center;
-            font-size: 13px;
-            color: #777;
-        }
-    </style>
+    }
+</style>
 </head>
 
 <body>
 
-<div class="header">
+<div class="topbar">
     OPERATOR DETAILS
 </div>
 
 <div class="container">
 
-    <!-- OPERATOR NAME -->
-    <h2>OPERATOR Mohammad Shabrez</h2>
+    <!-- HEADER WITH PHOTO -->
+    <div class="header-flex">
 
-    <!-- DETAILS -->
-    <div class="details">
+        <!-- LEFT SIDE -->
+        <div>
+            <h1>OPERATOR Mohammad Shabrez</h1>
+            <div class="badge">COMPETENT OPERATOR</div>
 
-        <p><strong>Status:</strong>
-            <span class="status">COMPETENT OPERATOR</span>
-        </p>
+            <div class="details">
+                <strong>Registration Number:</strong> <span>0551015729</span>
+                <strong>Title:</strong> <span>Mr</span>
+                <strong>First Name:</strong> <span>Mohammad</span>
+                <strong>Last Name:</strong> <span>Shabrez</span>
+            </div>
+        </div>
 
-        <p><strong>Registration Number:</strong> 0551015729</p>
-
-        <p><strong>Title:</strong> Mr</p>
-
-        <p><strong>First Name:</strong> Mohammad</p>
-
-        <p><strong>Last Name:</strong> Shabrez</p>
+        <!-- RIGHT SIDE PHOTO -->
+        <div class="photo">
+            <img src="photo.jpg" alt="Operator Photo">
+        </div>
 
     </div>
 
     <!-- COURSES -->
-    <h2>Qualifications</h2>
+    <div class="section">
+        <h2>Qualifications</h2>
 
-    <table>
+        <table>
+            <tr>
+                <th>Course</th>
+                <th>Status</th>
+            </tr>
 
-        <tr>
-            <th>Qualification</th>
-            <th>Expiry Date</th>
-            <th>Status</th>
-        </tr>
+            <tr>
+                <td>Appointed Person</td>
+                <td>Valid till 30-May-2026</td>
+            </tr>
 
-        <tr>
-            <td>Appointed Person</td>
-            <td>30-May-2026</td>
-            <td class="status">Valid</td>
-        </tr>
+            <tr>
+                <td>Crane/Lifting Operations Supervisor</td>
+                <td>Valid till 24-May-2026</td>
+            </tr>
 
-        <tr>
-            <td>Crane / Lifting Operations Supervisor</td>
-            <td>24-May-2026</td>
-            <td class="status">Valid</td>
-        </tr>
-
-        <tr>
-            <td>Safety in Slinging and Signalling (Rigging and Banksman)</td>
-            <td>21-May-2026</td>
-            <td class="status">Valid</td>
-        </tr>
-
-    </table>
+            <tr>
+                <td>
+                    Safety in Slinging and <br>
+                    Signalling (Rigging and Banksman)
+                </td>
+                <td>Valid till 21-May-2026</td>
+            </tr>
+        </table>
+    </div>
 
     <!-- MENU -->
-
     <div class="menu">
-
-        <span>ABOUT</span>
-
-        <span>SERVICES</span>
-
-        <span>COURSE LOCATOR</span>
-
-        <span>VERIFY</span>
-
-        <span>RESOURCES</span>
-
+        <div>ABOUT</div>
+        <div>SERVICES</div>
+        <div>COURSE LOCATOR</div>
+        <div>VERIFY</div>
+        <div>RESOURCES</div>
     </div>
 
     <!-- CONTACT -->
-
-    <h2>Contact</h2>
-
-    <p><strong>Organisation:</strong> RTITB</p>
-
-    <p><strong>Association:</strong> Oman Energy Association (OPAL)</p>
-
-    <p><strong>Website:</strong> https://www.rtitb.com</p>
+    <div class="section">
+        <h2>Contact</h2>
+        <p><strong>Email:</strong> https://www.rtitb.com/</p>
+    </div>
 
     <!-- FOOTER -->
-
     <div class="footer">
-
-        Privacy | Ts &amp; Cs | Safeguarding
-
-        <br><br>
-
-        Copyright © 2026 RTITB Limited
-
+        Privacy | Ts & Cs | Safeguarding <br><br>
+        Copyright © 2020 RTITB Limited
     </div>
 
 </div>
